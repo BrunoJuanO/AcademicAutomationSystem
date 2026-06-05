@@ -16,25 +16,25 @@ Due to confidentiality reasons, the source code, real credentials, internal URLs
 
 The main dashboard provides access to the core automation modules, including absent student automation, automatic class notifications, response verification and recovery tracking.
 
-![Dashboard](assets/screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ### Absent Student Automation
 
 This module allows the teacher to configure a personalized message and automatically contact students who missed previous classes.
 
-![Absent Student Automation](assets/screenshots/absent-student-automation.png)
+![Absent Student Automation](absent-student-automation.png)
 
 ### Automatic Class Notification
 
 This module is used to send automatic start notifications to students from new classes or specific groups.
 
-![Automatic Class Notification](assets/screenshots/class-notification.png)
+![Automatic Class Notification](class-notification.png)
 
 ### Automation Settings
 
 The settings screen allows the user to configure credentials, class groups, modules, teacher notification number and base message templates.
 
-![Automation Settings](assets/screenshots/settings.png)
+![Automation Settings](settings.png)
 
 ## Technologies Used
 
