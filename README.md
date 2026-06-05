@@ -1,14 +1,40 @@
-# Academic Automation System — Case Study
+# Auto Aula Prof — Academic Automation Platform Case Study
 
-> Internal automation web application built to reduce manual academic follow-up tasks.
+> Internal teacher automation platform developed to reduce repetitive academic follow-up tasks using Python, FastAPI, Selenium and browser automation.
 
-## About the Project
+## Overview
 
-This is a case study of an internal web application developed to automate academic communication and attendance follow-up processes.
+Auto Aula Prof is an internal web application created to help teachers automate repetitive academic routines, such as checking absent students, sending predefined messages, notifying new classes, monitoring student responses and supporting academic follow-up workflows.
 
-The system was created to help teachers and administrative staff identify absent students, send predefined messages, track responses, classify absence reasons through keywords, and register the information back into the school's system.
+The application was designed as a practical tool for a real educational environment, focusing on reducing manual work, improving consistency and making daily teacher tasks faster and more organized.
 
-Due to company confidentiality, the source code and real data are not publicly available.
+Due to confidentiality reasons, the source code, real credentials, internal URLs and student data are not publicly available.
+
+## Screenshots
+
+### Dashboard
+
+The main dashboard provides access to the core automation modules, including absent student automation, automatic class notifications, response verification and recovery tracking.
+
+![Dashboard](assets/screenshots/dashboard.png)
+
+### Absent Student Automation
+
+This module allows the teacher to configure a personalized message and automatically contact students who missed previous classes.
+
+![Absent Student Automation](assets/screenshots/absent-student-automation.png)
+
+### Automatic Class Notification
+
+This module is used to send automatic start notifications to students from new classes or specific groups.
+
+![Automatic Class Notification](assets/screenshots/class-notification.png)
+
+### Automation Settings
+
+The settings screen allows the user to configure credentials, class groups, modules, teacher notification number and base message templates.
+
+![Automation Settings](assets/screenshots/settings.png)
 
 ## Technologies Used
 
@@ -16,48 +42,61 @@ Due to company confidentiality, the source code and real data are not publicly a
 * FastAPI
 * Selenium
 * WebDriver Manager
-* HTML/CSS
+* HTML
+* CSS
 * JavaScript
 * Browser Automation
-* REST API Concepts
+* REST API concepts
 
 ## Main Features
 
-* Automated access to the school's internal system.
-* Identification of absent students.
-* Automated message sending based on student status.
-* New class start notifications.
-* Response tracking through predefined keywords.
-* Automatic classification of absence reasons.
-* Registration of justified absences into the school system.
-* Reduction of repetitive manual tasks.
+* Web dashboard for teacher task automation.
+* Automated browser interaction with an internal academic system.
+* Identification and follow-up of absent students.
+* Automatic message sending using customizable templates.
+* Class start notifications for new groups.
+* Response verification based on received messages.
+* Keyword-based response classification.
+* Support for registering absence reasons into the internal system.
+* Execution logs to monitor automation status.
+* Configuration screen for credentials, groups, modules and message templates.
 
 ## Problem Solved
 
-Before this system, teachers and staff had to manually check absent students, contact each person individually, interpret responses, and update the internal system.
+Before this project, academic follow-up tasks required manual checking, individual student contact, repeated message writing, response interpretation and system updates.
 
-This process was repetitive, time-consuming, and prone to human error.
+This process was repetitive, time-consuming and prone to inconsistency.
 
-The application improved the workflow by automating the most repetitive steps and allowing the team to focus on student support instead of manual data entry.
+Auto Aula Prof was created to automate the most repetitive parts of this workflow, allowing the teacher to focus more on student support and less on manual operational tasks.
 
 ## My Role
 
-I designed and developed the application, including the backend structure, automation flow, browser interaction logic, keyword-based response classification, and internal workflow improvements.
+I designed and developed the application, including:
+
+* Backend structure with FastAPI.
+* Browser automation flow using Selenium.
+* WebDriver setup with WebDriver Manager.
+* Frontend interface for the automation dashboard.
+* Message template logic.
+* Configuration workflow.
+* Response verification and keyword-based classification logic.
+* Execution logs for automation monitoring.
 
 ## Technical Challenges
 
-* Automating browser interactions with a third-party/internal school system.
-* Handling dynamic web pages using Selenium.
-* Creating reliable automation flows for repetitive tasks.
-* Structuring the application with FastAPI.
-* Protecting sensitive student and company data.
-* Designing a workflow that could be used by non-technical users.
+* Automating interactions with a third-party/internal academic system.
+* Handling browser automation reliably with Selenium.
+* Creating a simple interface for non-technical users.
+* Managing customizable message templates.
+* Structuring the system to support multiple automation modules.
+* Protecting sensitive student, company and system information.
+* Designing a workflow that could be used in a real educational environment.
 
 ## Confidentiality Notice
 
-This repository contains only a case study.
+This repository is a case study only.
 
-The source code, company name, real URLs, credentials, student data, and internal business information are not included due to confidentiality reasons.
+The source code, company information, real credentials, internal URLs, student data and private business logic are not included due to confidentiality restrictions.
 
 ## Status
 
